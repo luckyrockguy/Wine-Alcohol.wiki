@@ -9,6 +9,8 @@ Emmanuel Rouget
 비비노 4.1
 
 
+<img width="140" height="465" alt="image" src="https://github.com/user-attachments/assets/3f01bbcb-e446-468c-9ff7-299d16678174" />
+
 https://gogiwines.orderport.net/wines/Wines
 [2017 Pinot Noir "ERINN"](https://gogiwines.orderport.net/product-details/0047/2017-pinot-noir-erinn)
 2017 Pinot Noir "ERINN"
